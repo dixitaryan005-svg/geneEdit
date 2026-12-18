@@ -5,8 +5,8 @@
   "private": true,
   "engines": { "node": ">=22.5" },
   "scripts": {
-    "start": "node --disable-warning=ExperimentalWarning server/index.js",
-    "dev": "node --watch --disable-warning=ExperimentalWarning server/index.js",
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch --disable-warning=ExperimentalWarning server/index.js",
     "test": "node --test --disable-warning=ExperimentalWarning test/*.test.js"
   },
   "dependencies": {
